@@ -64,13 +64,13 @@ coin-hub/
 Clone o repositório:
 
 ```bash
-git clone https://github.com/seu-usuario/coin-hub.git
+git clone https://github.com/VitorPaloco/CoinHub.git
 ```
 
 Acesse a pasta do projeto:
 
 ```bash
-cd coin-hub
+cd CoinHub
 ```
 
 Instale as dependências:
