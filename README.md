@@ -42,23 +42,6 @@ A ferramenta permite visualizar cotações atuais e acompanhar o histórico de p
 * Litecoin (LTC);
 * Ripple (XRP).
 
-## 📂 Estrutura do Projeto
-
-```bash
-coin-hub/
-├── app.py
-├── requirements.txt
-└── README.md
-```
-
-## 🔧 Requisitos
-
-* Python 3.10+;
-* Streamlit;
-* Pandas;
-* Requests;
-* Conexão com internet.
-
 ## 🚀 Instalação
 
 Clone o repositório:
